@@ -1,6 +1,7 @@
-streamlit
-pandas
-altair
-numpy
-scikit-learn
-matplotlib
+streamlit>=1.51.0
+pandas>=2.3.3
+plotly>=5.15.0
+numpy>=1.26.4
+scikit-learn>=1.3.2
+altair>=5.1.0
+matplotlib>=3.8.0
